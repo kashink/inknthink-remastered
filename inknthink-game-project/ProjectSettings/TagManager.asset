@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - P1
+  - P2
+  - P1Buttom
+  - P2Buttom
+  - EndButtom
+  - Floor
+  - P1Door
+  - P2Door
+  - EmptyDoor
+  - P2MovingPlatform
+  - P1MovingPlatform
+  - Obstacle
+  - Pipe
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Floor
+  - Water
+  - UI
+  - P1
+  - P2
+  - P1Floor
+  - P2Floor
+  - EmptyDoor
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

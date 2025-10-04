@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/UndevGamesPresents.unity
+    guid: 55de95323c6e17042a442a4b81273c60
+  - enabled: 1
+    path: Assets/Scenes/Eastasiasoft.unity
+    guid: cbfcfe34bbccb2c47aff42d2bb6cf1c9
+  - enabled: 1
+    path: Assets/Scenes/StartScene.unity
+    guid: 7286f6f5ac993db4c91851a15af4026d
+  - enabled: 1
+    path: Assets/Scenes/SelectCharacter.unity
+    guid: 99c30512aa6ba4b4e9fa206f80a54ce2
+  - enabled: 1
+    path: Assets/Scenes/SelectMode.unity
+    guid: 591f2f2360edd2542b1a650d0797f58f
+  - enabled: 1
+    path: Assets/Scenes/ContinueGame.unity
+    guid: ce444f039e6824841839a65017387f4a
+  - enabled: 1
+    path: Assets/Scenes/Levels/1-Simples 1-5/Level1.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Levels/1-Simples 1-5/Level2.unity
+    guid: 9225644444fb24147b8ced4111804bea
+  - enabled: 1
+    path: Assets/Scenes/Levels/1-Simples 1-5/Level3.unity
+    guid: 839a3dd902a02c04b84bb83f20c037d5
+  - enabled: 1
+    path: Assets/Scenes/Levels/1-Simples 1-5/Level4.unity
+    guid: 6a44b5a8bff5a3542b89cdfbd81403f8
+  - enabled: 1
+    path: Assets/Scenes/Levels/1-Simples 1-5/Level5.unity
+    guid: 93006ed4f7fd72d498e907f295efe9e2
+  - enabled: 1
+    path: Assets/Scenes/Levels/2-Morte 6-7/Level6.unity
+    guid: 050f30440c2146d4eba90db4db160f8f
+  - enabled: 1
+    path: Assets/Scenes/Levels/2-Morte 6-7/Level7.unity
+    guid: a01cd99e5c4409a408df8da330b1ad7d
+  - enabled: 1
+    path: Assets/Scenes/Levels/3-BotaoBranco 8-10/Level8.unity
+    guid: fd0cee5373ddec3468ce6068b7167c75
+  - enabled: 1
+    path: Assets/Scenes/Levels/3-BotaoBranco 8-10/Level9.unity
+    guid: 99145f896beab404f932c75630925bd2
+  - enabled: 1
+    path: Assets/Scenes/Levels/3-BotaoBranco 8-10/Level10-FirstKey.unity
+    guid: 561e89dda63517b429c14aeee38af8ee
+  - enabled: 1
+    path: Assets/Scenes/Levels/4-PortaBranca 11-12/Level11.unity
+    guid: 5e3e4d95f7c3a8949883ed0a9406b261
+  - enabled: 1
+    path: Assets/Scenes/Levels/4-PortaBranca 11-12/Level12.unity
+    guid: 48eb54e0aff212c45aac252f79ef3136
+  - enabled: 1
+    path: Assets/Scenes/Levels/5-Plataforma 13-14/Level13.unity
+    guid: dcb07544bfc575f4593883b9f04dde29
+  - enabled: 1
+    path: Assets/Scenes/Levels/5-Plataforma 13-14/Level14.unity
+    guid: 3ceb4e863108f79448490e726f34e80c
+  - enabled: 1
+    path: Assets/Scenes/Levels/6-Teleporte 15-17/Level15.unity
+    guid: d6ef7c6c269947748ad381e693e4117e
+  - enabled: 1
+    path: Assets/Scenes/Levels/6-Teleporte 15-17/Level16.unity
+    guid: 406b06733bbb6f743b196eaea270386a
+  - enabled: 1
+    path: Assets/Scenes/Levels/6-Teleporte 15-17/Level17.unity
+    guid: 3e35e657e1634304ba5c6a6400243370
+  - enabled: 1
+    path: Assets/Scenes/Levels/7-PlataformaBranca 18-19/Level18.unity
+    guid: 4635c5dcc8183fe47806504452435835
+  - enabled: 1
+    path: Assets/Scenes/Levels/7-PlataformaBranca 18-19/Level19.unity
+    guid: fcf06564187fbfe4bb216ddf779a4e88
+  - enabled: 1
+    path: Assets/Scenes/Levels/8-All in one 20-21/Level20-SecondKey.unity
+    guid: d036124be33bb8e4cbe80a0706bd9ea5
+  - enabled: 1
+    path: Assets/Scenes/Levels/8-All in one 20-21/Level21.unity
+    guid: c467e41a2bc24bc4e8e08a6c7eb22fec
+  - enabled: 1
+    path: Assets/Scenes/Levels/9-Fases escuro 22-24/Level22.unity
+    guid: 720715e0a378d6644810ff556324844e
+  - enabled: 1
+    path: Assets/Scenes/Levels/9-Fases escuro 22-24/Level23.unity
+    guid: 49c96fc52e553da4eacc130e9d585ba9
+  - enabled: 1
+    path: Assets/Scenes/Levels/9-Fases escuro 22-24/Level24-ThirdKey.unity
+    guid: ec95022f4f9deb34bafa6594b703b805
+  - enabled: 1
+    path: Assets/Scenes/Levels/10-Sewer 25-30/Level25.unity
+    guid: 8234948acfea2ed41a04d6862e3fe5ea
+  - enabled: 1
+    path: Assets/Scenes/Levels/10-Sewer 25-30/Level27.unity
+    guid: c52c9acf764523b419bdbd8240841e0b
+  - enabled: 1
+    path: Assets/Scenes/Levels/12-FasesObstaculos 31-39/Level31.unity
+    guid: 6644db78cbcab15438d84fd7be2f3c9a
+  - enabled: 1
+    path: Assets/Scenes/Levels/12-FasesObstaculos 31-39/Level32.unity
+    guid: b884b7b39fe9f3a46b8b686f77e1839b
+  - enabled: 1
+    path: Assets/Scenes/Levels/12-FasesObstaculos 31-39/Level33.unity
+    guid: 0468a8896442b9b40b1996869297fafe
+  - enabled: 1
+    path: Assets/Scenes/Levels/12-FasesObstaculos 31-39/Level34.unity
+    guid: 52d1ea19daf531c449f1a5dccb4fbf22
+  - enabled: 1
+    path: Assets/Scenes/Levels/12-FasesObstaculos 31-39/Level35.unity
+    guid: 8f45ed766e8b99d428d88b8d4444df4e
+  - enabled: 1
+    path: Assets/Scenes/Levels/13-FasesObstaculos escuro 40/Level40.unity
+    guid: 2cf5324f2612e9c4ebbdeaa216b8a69a
+  - enabled: 1
+    path: Assets/Scenes/Levels/14-LastLevel/LastLevel.unity
+    guid: a2f92b63234128841928e547f66f458b
+  - enabled: 1
+    path: Assets/Scenes/Levels/15-Ice 41-50/Level41.unity
+    guid: 4dd7a34c42e52024fb76f14a3436241c
+  - enabled: 1
+    path: Assets/Scenes/Levels/16-LastLevelFinal/LastLevelFinal.unity
+    guid: 40dc24e4dbffe4d46baa979c178f533a
+  - enabled: 1
+    path: Assets/Scenes/Halloween/Halloween1.unity
+    guid: baf2c382a0c554c4bb5a92e0493ae7bf
+  - enabled: 1
+    path: Assets/Scenes/Halloween/Halloween2.unity
+    guid: 387b35576c8a0f2418d4cc3ee8576fdc
+  - enabled: 1
+    path: Assets/Scenes/Halloween/Halloween3.unity
+    guid: 2cf712dc54c585f468e211b79e144315
+  - enabled: 1
+    path: Assets/Scenes/Halloween/Halloween4.unity
+    guid: 88df94dd22ea7c54c8841e48566cd28d
+  - enabled: 1
+    path: Assets/Scenes/Halloween/Halloween5.unity
+    guid: 95a8fe94d3d575648af51761d241d78f
+  - enabled: 1
+    path: Assets/Scenes/Halloween/HalloweenFinal.unity
+    guid: 74c205d45442e90499c7a6352c75ff7e
+  - enabled: 1
+    path: Assets/Scenes/Carnaval/Carnaval1.unity
+    guid: ff5db271ba70b6a428173c22175901ac
+  - enabled: 1
+    path: Assets/Scenes/Christmas/Christmas1.unity
+    guid: d3c51add3435a67489bb18720d9c37aa
+  m_configObjects: {}

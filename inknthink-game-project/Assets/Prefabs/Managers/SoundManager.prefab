@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4623828479795105402
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8234651298791936718}
+  - component: {fileID: 1509118216469275542}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8234651298791936718
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4623828479795105402}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1509118216469275542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4623828479795105402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2193b42dfe0a56844bd50494c0da38af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  confirm: {fileID: 4109402932076499978, guid: ea7d38361e666dc48aa70f1b870ebf8d, type: 3}
+  startGame: {fileID: 8040568356325873757, guid: 2fb379ee9de281e438f9121c31252af9, type: 3}
+  click: {fileID: 8312828565446669772, guid: 348575abbe854fe41a754233829058b5, type: 3}
+  hover: {fileID: 8585210796787562320, guid: 79934a4a625961c42b0828eee3f2b6de, type: 3}
+  returnSFX: {fileID: 6367521663762287054, guid: 75d438eff6705eb46ab9193580938c6c, type: 3}
+  selectChar: {fileID: 5827585044947823348, guid: 37d2d9a92ef50b44086bd9374a8ed7b6, type: 3}
+  continueSFX: {fileID: 4257407672812759740, guid: 1c87e84916977744fa62c5d7255cafc8, type: 3}
+  playerJump: {fileID: 3313212325413353605, guid: 0a344f568cee8b14c915d20aec00cfb9, type: 3}
+  playerSpawn: {fileID: 4664786906525495099, guid: f4301d1e7dfd17540b580ef55234453d, type: 3}
+  playerMove: {fileID: 7901594170419573638, guid: f8094c2ed865511409bd8c193f06a50a, type: 3}
+  player1FirstLand: {fileID: 6549204150517984524, guid: 7cf0b405d69e0ff40b7b020150781049, type: 3}
+  player2FirstLand: {fileID: 1174309395976483652, guid: fa8d8fd1ceb081044b97f46f6fbf2273, type: 3}
+  playerLandDefaultLow: {fileID: 5992329703257831143, guid: 2ba3b958f73cc554b88aa001c181bb57, type: 3}
+  playerDeathCrushed: {fileID: 3559233809234232869, guid: 319b2c4fb7396a645b4f659ba948b9fb, type: 3}
+  pauseVCA: {fileID: 4164165063440584276, guid: 82067697dde01db4a8995bfa0bd7336d, type: 3}
+  buttonPressed: {fileID: 6886956145823677662, guid: 5c13c97b5aa7cc843b0fb190b7d920f3, type: 3}
+  buttonUnpressed: {fileID: 7536246702040514360, guid: 87eba795f8fef23429ae8db38290948b, type: 3}
+  buttonPainted: {fileID: 7398915593343079618, guid: 1b1d420dd16e9fb4aa9fe5da2845f6ae, type: 3}
+  doorOpening: {fileID: 3876695463501784487, guid: cdf5d67f93a5d704f86b97e6d344e509, type: 3}
+  doorClosing: {fileID: 3321498575653599921, guid: bae8f34b96ce2d544818a31ebd13a2a1, type: 3}
+  doorPainted: {fileID: 6174004352337348959, guid: b1dd8cc7b22c77d449d3d077cbc77d25, type: 3}
+  flagIn1: {fileID: 7343985552471588040, guid: 237b0237ea87a824985fb87b44cd8506, type: 3}
+  flagIn2: {fileID: 5334708155248631780, guid: 6d25cefa90271b84fb91d090679050b6, type: 3}
+  flagOut: {fileID: 1968001410500157299, guid: 61c6551a632f2c843ad873a09481ea75, type: 3}
+  teleport: {fileID: 3112110035549776861, guid: 390c30e5eb087134ea2fde184321a88c, type: 3}
+  tileCracking: {fileID: 8571986041289623514, guid: e3fa0f054a0ceea4ba3f9ed812fd378c, type: 3}
+  tileRestoring: {fileID: 2969873464826717585, guid: 6b20885b112e033439aa2b00cdbcc688, type: 3}
+  platformActive: {fileID: 4161121792930219645, guid: 7d313f332af775b44acc95d42256288c, type: 3}
+  platformDeactive: {fileID: 1146077071288480638, guid: 57a0a806fca208d429425d10e82fb37d, type: 3}
+  scoreDone: {fileID: 5577409309991649677, guid: 3e3d1c70a479e554491ebae349a0e60d, type: 3}
+  scoreP1: {fileID: 606808159280911042, guid: aaf006412de3fc44581619323d94bcc1, type: 3}
+  scoreP2: {fileID: 1690740812534044570, guid: 3c2e9293ac6715a4cb627d6e65b38d1d, type: 3}
+  poisonDrip: {fileID: 5710824881832731425, guid: 47eab4a8a584d71408f9c9d7d143ba5e, type: 3}
+  lightBlink: {fileID: 252046017950980942, guid: 1f2826f86aa39bf4e863ae7d795d2451, type: 3}
+  ghost: {fileID: 6500171478655328324, guid: 9e24b19c273937847818157796835df2, type: 3}
+  keyDoor: {fileID: 9089947696526128187, guid: a5444f2a2bb2e7b4983727719637df5f, type: 3}
+  getKey: {fileID: 6390629750921422135, guid: b40ced3f3fd9b464e9cd10417814a5a9, type: 3}

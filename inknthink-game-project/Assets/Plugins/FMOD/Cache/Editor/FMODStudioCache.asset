@@ -1,0 +1,1763 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8929256895615960832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: ../Ink_nThink-fmod/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 638569164250000000
+  FileSizes:
+  - Name: Desktop
+    Value: 38452320
+  - Name: PS4
+    Value: 81600
+  - Name: PS5
+    Value: 33701408
+  - Name: Scarlett
+    Value: 33701408
+  - Name: Switch
+    Value: 164213536
+  - Name: XboxOne
+    Value: 57001024
+  Exists: 1
+--- !u!114 &-8888010685550340851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_inicio_roxo
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_inicio_roxo
+  Guid:
+    Data1: 873903215
+    Data2: 1211286150
+    Data3: -600486234
+    Data4: 893664643
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-8794342041333008956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/UI/sfx_score_count_roxo
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/UI/sfx_score_count_roxo
+  Guid:
+    Data1: -630836149
+    Data2: 1248646890
+    Data3: 1375646133
+    Data4: -1372371383
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-8310601438205194419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/sfx_scenario_flag_in/player
+  m_EditorClassIdentifier: 
+  Name: player
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 784242201
+    data2: 1443416916
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-7867491738631569114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_bloco_cimento_retornando
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_bloco_cimento_retornando
+  Guid:
+    Data1: 1016607948
+    Data2: 1166668153
+    Data3: 678850949
+    Data4: -1538735605
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3500
+--- !u!114 &-7710030995291403125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_powerup_pegar_chave
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_powerup_pegar_chave
+  Guid:
+    Data1: 1160880504
+    Data2: 1287488917
+    Data3: 612851901
+    Data4: 1690817840
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-6781071329290200992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_dead_encontar_lava
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_dead_encontar_lava
+  Guid:
+    Data1: -719655073
+    Data2: 1262679693
+    Data3: -1083146852
+    Data4: -154964754
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-6760623288838757000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/UI/sfx_score_done
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/UI/sfx_score_done
+  Guid:
+    Data1: -85681525
+    Data2: 1165595920
+    Data3: -207502448
+    Data4: -112947371
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-5504099462696586700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_jump
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_jump
+  Guid:
+    Data1: 1740895228
+    Data2: 1216219685
+    Data3: 1490980995
+    Data4: 1030182833
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-5133089394218065490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_teleporter
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_teleporter
+  Guid:
+    Data1: -1329102260
+    Data2: 1317437727
+    Data3: -395446129
+    Data4: 646220022
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-4654295091640712175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/music_fase_carnaval/fase
+  m_EditorClassIdentifier: 
+  Name: fase
+  StudioPath: 
+  Min: 0
+  Max: 20
+  Default: 0
+  ID:
+    data1: 2216191938
+    data2: 2151077719
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-4306980888424648749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_fase_carnaval
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_fase_carnaval
+  Guid:
+    Data1: -685836421
+    Data2: 1323537784
+    Data3: 1483798923
+    Data4: 108102067
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -4654295091640712175}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 325866
+--- !u!114 &-4302877130120118406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_door_close
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_door_close
+  Guid:
+    Data1: -1273628457
+    Data2: 1191105096
+    Data3: -1465826911
+    Data4: -1757052188
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-3527771656549128497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Ambience/sfx_ambience_lamp_queimada
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Ambience/sfx_ambience_lamp_queimada
+  Guid:
+    Data1: -344846020
+    Data2: 1114351155
+    Data3: -867227749
+    Data4: -2131188103
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 8000
+--- !u!114 &-3436401850785544305
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_quickmenu_continue
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_quickmenu_continue
+  Guid:
+    Data1: -471655091
+    Data2: 1310150114
+    Data3: -1583923314
+    Data4: 1086016315
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1995
+--- !u!114 &-3428289675620271726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_fase_1
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_fase_1
+  Guid:
+    Data1: 176263756
+    Data2: 1165136207
+    Data3: 1194177471
+    Data4: -210369496
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 4552076675004277980}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 591599
+--- !u!114 &-2758401923257731832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_pouso
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_pouso
+  Guid:
+    Data1: 180265126
+    Data2: 1267777837
+    Data3: 1179213975
+    Data4: 543391621
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 1334515397042655709}
+  - {fileID: 5777603448514739931}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-2428083630582224330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_fase_gelo
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_fase_gelo
+  Guid:
+    Data1: -2035539284
+    Data2: 1147961651
+    Data3: 971072415
+    Data4: -1103518466
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 115200
+--- !u!114 &-2152973193034112997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/UI/sfx_score_count_verde
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/UI/sfx_score_count_verde
+  Guid:
+    Data1: 258367340
+    Data2: 1098670171
+    Data3: 1078999180
+    Data4: 805316669
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-2151717615148125041
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_mudar_cor_botao
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_mudar_cor_botao
+  Guid:
+    Data1: -246797614
+    Data2: 1253142378
+    Data3: -633832024
+    Data4: -1689241951
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-2066208104584333623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: ../Ink_nThink-fmod/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 638569164250000000
+  FileSizes:
+  - Name: Desktop
+    Value: 3714
+  - Name: PS4
+    Value: 3714
+  - Name: PS5
+    Value: 3714
+  - Name: Scarlett
+    Value: 3714
+  - Name: Switch
+    Value: 3714
+  - Name: XboxOne
+    Value: 3714
+  Exists: 1
+--- !u!114 &-1848821259115033408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_fase_caverna
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_fase_caverna
+  Guid:
+    Data1: -1381720431
+    Data2: 1325373201
+    Data3: -1972089192
+    Data4: -183769106
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 1279671873639945565}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 642291
+--- !u!114 &-1772299408771199301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_menu_startgame
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_menu_startgame
+  Guid:
+    Data1: -1688471717
+    Data2: 1300735777
+    Data3: 509412265
+    Data4: 1254572626
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4000
+--- !u!114 &-1608880267667835788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_flag_in
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_flag_in
+  Guid:
+    Data1: 1158366919
+    Data2: 1340823516
+    Data3: 769368198
+    Data4: -552094905
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -8310601438205194419}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-982629965649062139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_dead_esmagamento
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_dead_esmagamento
+  Guid:
+    Data1: 253971367
+    Data2: 1132312102
+    Data3: -590218855
+    Data4: -198964914
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &-829432255759669296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: snapshot:/pause
+  m_EditorClassIdentifier: 
+  Path: snapshot:/pause
+  Guid:
+    Data1: 500122513
+    Data2: 1312279290
+    Data3: -278737220
+    Data4: 879626304
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &-495731765939580166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_halloween
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_halloween
+  Guid:
+    Data1: 454747480
+    Data2: 1291735952
+    Data3: 722594736
+    Data4: 1648182480
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 178285
+--- !u!114 &-310520037068108282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_andando_caixote_quebrado
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_andando_caixote_quebrado
+  Guid:
+    Data1: 1599334594
+    Data2: 1171155044
+    Data3: 1448372140
+    Data4: -937969442
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1500
+--- !u!114 &-182067726458475443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_charmenu_hover
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_charmenu_hover
+  Guid:
+    Data1: 342056233
+    Data2: 1233220478
+    Data3: 1378904499
+    Data4: -306174077
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: -2066208104584333623}
+  - {fileID: -8929256895615960832}
+  EditorEvents:
+  - {fileID: -182067726458475443}
+  - {fileID: 4972907073820768562}
+  - {fileID: 8259987810522250215}
+  - {fileID: -3428289675620271726}
+  - {fileID: -3436401850785544305}
+  - {fileID: -1772299408771199301}
+  - {fileID: -8888010685550340851}
+  - {fileID: -6760623288838757000}
+  - {fileID: -829432255759669296}
+  - {fileID: 5245729154887014631}
+  - {fileID: -2758401923257731832}
+  - {fileID: 654316495727099738}
+  - {fileID: 7711214548629224460}
+  - {fileID: 3100785222065524447}
+  - {fileID: 5635081656946119349}
+  - {fileID: 4475827839488765624}
+  - {fileID: -310520037068108282}
+  - {fileID: -1608880267667835788}
+  - {fileID: 8790253561506092874}
+  - {fileID: 5936788497535949553}
+  - {fileID: 5777403796970439215}
+  - {fileID: 6909440517390907881}
+  - {fileID: 5939523641050284388}
+  - {fileID: 4719493698533084925}
+  - {fileID: -5504099462696586700}
+  - {fileID: 6333659616997962145}
+  - {fileID: 5552998543204902868}
+  - {fileID: 7809070689748378327}
+  - {fileID: -8794342041333008956}
+  - {fileID: -5133089394218065490}
+  - {fileID: -6781071329290200992}
+  - {fileID: -2152973193034112997}
+  - {fileID: -7710030995291403125}
+  - {fileID: -982629965649062139}
+  - {fileID: 5918703870528651015}
+  - {fileID: 5207722992612076461}
+  - {fileID: -2151717615148125041}
+  - {fileID: 6421416738803808455}
+  - {fileID: 6678393667697369306}
+  - {fileID: 3989326405436828224}
+  - {fileID: -3527771656549128497}
+  - {fileID: -7867491738631569114}
+  - {fileID: 8664816654227871411}
+  - {fileID: -4302877130120118406}
+  - {fileID: -495731765939580166}
+  - {fileID: -2428083630582224330}
+  - {fileID: -4306980888424648749}
+  - {fileID: 2266233570442324797}
+  - {fileID: 4848750448366528085}
+  - {fileID: -1848821259115033408}
+  - {fileID: 7255065857540795694}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: -8929256895615960832}
+  StringsBanks:
+  - {fileID: -2066208104584333623}
+  cacheTime: 638569164250000000
+  cacheVersion: 131609
+--- !u!114 &185446089219222827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/music_fase_natal/fase
+  m_EditorClassIdentifier: 
+  Name: fase
+  StudioPath: 
+  Min: 0
+  Max: 20
+  Default: 0
+  ID:
+    data1: 2216191938
+    data2: 2151077719
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &654316495727099738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_menu_click
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_menu_click
+  Guid:
+    Data1: -1105044568
+    Data2: 1324528572
+    Data3: -616207702
+    Data4: 1790384238
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &1279671873639945565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/music_fase_caverna/fase
+  m_EditorClassIdentifier: 
+  Name: fase
+  StudioPath: 
+  Min: 0
+  Max: 20
+  Default: 0
+  ID:
+    data1: 2216191938
+    data2: 2151077719
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &1334515397042655709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/sfx_player_pouso/altura
+  m_EditorClassIdentifier: 
+  Name: altura
+  StudioPath: 
+  Min: 0
+  Max: 100
+  Default: 0
+  ID:
+    data1: 2017280745
+    data2: 3972496342
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &2266233570442324797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_fase_esgoto
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_fase_esgoto
+  Guid:
+    Data1: -1842081982
+    Data2: 1333792142
+    Data3: 1317878706
+    Data4: 1406056368
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 152000
+--- !u!114 &2298163617882762598
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/music_radio/fase
+  m_EditorClassIdentifier: 
+  Name: fase
+  StudioPath: 
+  Min: 0
+  Max: 20
+  Default: 0
+  ID:
+    data1: 2216191938
+    data2: 2151077719
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &2656344072627921816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/sfx_scenario_elevador/elevador_ative
+  m_EditorClassIdentifier: 
+  Name: elevador_ative
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2696024294
+    data2: 84481521
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &3100785222065524447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_flag_out
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_flag_out
+  Guid:
+    Data1: -710204494
+    Data2: 1130625948
+    Data3: -1715268223
+    Data4: -1333110361
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &3989326405436828224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_mudar_cor_porta
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_mudar_cor_porta
+  Guid:
+    Data1: -1429655499
+    Data2: 1282605744
+    Data3: -1613398626
+    Data4: -450640575
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &4475827839488765624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_encostaparede
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_encostaparede
+  Guid:
+    Data1: -1052133451
+    Data2: 1127451296
+    Data3: 1662364035
+    Data4: 1073549449
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &4552076675004277980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/music_fase_1/fase
+  m_EditorClassIdentifier: 
+  Name: fase
+  StudioPath: 
+  Min: 0
+  Max: 20
+  Default: 0
+  ID:
+    data1: 2216191938
+    data2: 2151077719
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &4719493698533084925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_spawn
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_spawn
+  Guid:
+    Data1: 907602940
+    Data2: 1185412781
+    Data3: -1666705504
+    Data4: -176476049
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &4835971656295227741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/sfx_scenario_elevador/elevador_final
+  m_EditorClassIdentifier: 
+  Name: elevador_final
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1676244071
+    data2: 3080870676
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &4848750448366528085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_radio
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_radio
+  Guid:
+    Data1: 1758117896
+    Data2: 1098053446
+    Data3: -1475575403
+    Data4: -379692463
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 2298163617882762598}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1241648
+--- !u!114 &4972907073820768562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_andando_espinhos
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_andando_espinhos
+  Guid:
+    Data1: -2068074188
+    Data2: 1216249030
+    Data3: 1164861600
+    Data4: 609919072
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &5207722992612076461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_elevador
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_elevador
+  Guid:
+    Data1: 1675267009
+    Data2: 1188011695
+    Data3: -1457048390
+    Data4: -1813589777
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 4835971656295227741}
+  - {fileID: 2656344072627921816}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 11350
+--- !u!114 &5245729154887014631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_botton_unpressed
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_botton_unpressed
+  Guid:
+    Data1: 13014684
+    Data2: 1122754765
+    Data3: -541249639
+    Data4: -1234858655
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &5552998543204902868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_powerup_chave_portacena
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_powerup_chave_portacena
+  Guid:
+    Data1: -1531704558
+    Data2: 1180340175
+    Data3: 849180321
+    Data4: 1810346978
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 12000
+--- !u!114 &5635081656946119349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_menu_click_return
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_menu_click_return
+  Guid:
+    Data1: -1684174667
+    Data2: 1243327837
+    Data3: 1693456311
+    Data4: -1824707238
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1997
+--- !u!114 &5777403796970439215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_menu_telainicial_click
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_menu_telainicial_click
+  Guid:
+    Data1: -121183265
+    Data2: 1157336560
+    Data3: 1765913522
+    Data4: -617570946
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1935
+--- !u!114 &5777603448514739931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/sfx_player_pouso/tipo de solo
+  m_EditorClassIdentifier: 
+  Name: tipo de solo
+  StudioPath: 
+  Min: 0
+  Max: 5
+  Default: 0
+  ID:
+    data1: 874372282
+    data2: 3530832273
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &5918703870528651015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Ambience/sfx_ambience_portal
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Ambience/sfx_ambience_portal
+  Guid:
+    Data1: -1398815825
+    Data2: 1234205171
+    Data3: 1806836120
+    Data4: 1687887700
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 21569
+--- !u!114 &5936788497535949553
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_charmenu_select
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_charmenu_select
+  Guid:
+    Data1: 13812189
+    Data2: 1192932380
+    Data3: -1469249632
+    Data4: -1097617148
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &5939523641050284388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_botton_pressed
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_botton_pressed
+  Guid:
+    Data1: 1700395512
+    Data2: 1228799475
+    Data3: -490699592
+    Data4: -1286974300
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &6333659616997962145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI MENU/ui_menu_hover
+  m_EditorClassIdentifier: 
+  Path: event:/UI MENU/ui_menu_hover
+  Guid:
+    Data1: -1084861697
+    Data2: 1252628339
+    Data3: 731948980
+    Data4: 380225335
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &6421416738803808455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Ambience/sfx_ambience_fogueira
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Ambience/sfx_ambience_fogueira
+  Guid:
+    Data1: 1101461469
+    Data2: 1098743783
+    Data3: -1811192694
+    Data4: -876552059
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 23417
+--- !u!114 &6678393667697369306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_bloco_cimento_quebrando
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_bloco_cimento_quebrando
+  Guid:
+    Data1: -766963951
+    Data2: 1104407129
+    Data3: -1261410646
+    Data4: 146824596
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3500
+--- !u!114 &6909440517390907881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_door_open
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_door_open
+  Guid:
+    Data1: 229873644
+    Data2: 1312156991
+    Data3: -1470907740
+    Data4: 1009815377
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &7255065857540795694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_fase_natal
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_fase_natal
+  Guid:
+    Data1: -237934104
+    Data2: 1265342590
+    Data3: 1205150650
+    Data4: -134021257
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 185446089219222827}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 304904
+--- !u!114 &7711214548629224460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_andar_sairdeinercia
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_andar_sairdeinercia
+  Guid:
+    Data1: 684635304
+    Data2: 1087489402
+    Data3: -2022762817
+    Data4: 353955361
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &7809070689748378327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Scenario/sfx_scenario_gotas_de_lava
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Scenario/sfx_scenario_gotas_de_lava
+  Guid:
+    Data1: -1934878140
+    Data2: 1254130695
+    Data3: -36749695
+    Data4: -910322787
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4000
+--- !u!114 &8259987810522250215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/music_menu
+  m_EditorClassIdentifier: 
+  Path: event:/Music/music_menu
+  Guid:
+    Data1: -1359845318
+    Data2: 1123313541
+    Data3: 933580195
+    Data4: -1175212415
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 92307
+--- !u!114 &8664816654227871411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Ambience/sfx_ambience_fantasmas
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Ambience/sfx_ambience_fantasmas
+  Guid:
+    Data1: -1117755954
+    Data2: 1251866477
+    Data3: -1291048027
+    Data4: 677951170
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 8000
+--- !u!114 &8790253561506092874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFx/Gameplay/Player/sfx_player_inicio_verde
+  m_EditorClassIdentifier: 
+  Path: event:/SFx/Gameplay/Player/sfx_player_inicio_verde
+  Guid:
+    Data1: -188223800
+    Data2: 1086716350
+    Data3: -1583992387
+    Data4: 2079920850
+  Banks:
+  - {fileID: -8929256895615960832}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
